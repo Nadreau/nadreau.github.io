@@ -1,0 +1,187 @@
+[
+ {
+  "id": "apple-watch",
+  "title": "Apple Watch SE 3, 44mm",
+  "options": [
+   {
+    "id": "gps",
+    "name": "Apple Watch SE 3, GPS, 44mm",
+    "price": "$200\u2013230 on Amazon",
+    "was": "$279",
+    "url": "https://www.apple.com/apple-watch-se/"
+   },
+   {
+    "id": "cell",
+    "name": "Apple Watch SE 3, GPS + Cellular, 44mm",
+    "price": "$329",
+    "was": "",
+    "url": "https://www.apple.com/apple-watch-se/"
+   }
+  ]
+ },
+ {
+  "id": "audible",
+  "title": "Audible gift membership",
+  "options": [
+   {
+    "id": "m1",
+    "name": "1 month",
+    "price": "$15",
+    "was": "",
+    "url": "https://www.audible.com/ep/giftcenter"
+   },
+   {
+    "id": "m3",
+    "name": "3 months",
+    "price": "$45",
+    "was": "",
+    "url": "https://www.audible.com/ep/giftcenter"
+   },
+   {
+    "id": "m6",
+    "name": "6 months",
+    "price": "$90",
+    "was": "",
+    "url": "https://www.audible.com/ep/giftcenter"
+   },
+   {
+    "id": "m12",
+    "name": "12 months",
+    "price": "$150",
+    "was": "",
+    "url": "https://www.audible.com/ep/giftcenter"
+   }
+  ]
+ },
+ {
+  "id": "idea-owala",
+  "title": "Owala FreeSip Sway Golf bottle, 30 oz",
+  "options": [
+   {
+    "id": "o1",
+    "name": "Owala 30 oz FreeSip Sway Golf",
+    "price": "$32\u201340",
+    "was": "",
+    "url": "https://www.dickssportinggoods.com/p/owala-30-ozfreesip-sway-golf-travel-tumbler-25owauhydr30zfrspshhs/25owauhydr30zfrspshhs"
+   }
+  ]
+ },
+ {
+  "id": "idea-stock",
+  "title": "A share of a stock or ETF",
+  "options": []
+ },
+ {
+  "id": "iphone-duo",
+  "title": "New iPhone: the Duo (or an iPhone 18 Pro)",
+  "options": [
+   {
+    "id": "duo256",
+    "name": "iPhone Duo, 256GB, Night Sky",
+    "price": "$1,999",
+    "was": "",
+    "url": "https://www.apple.com/iphone-duo/"
+   },
+   {
+    "id": "pro256",
+    "name": "iPhone 18 Pro, 256GB",
+    "price": "$1,199",
+    "was": "",
+    "url": "https://www.apple.com/iphone-18-pro/"
+   }
+  ]
+ },
+ {
+  "id": "noodle",
+  "title": "TaylorMade Noodle golf balls",
+  "options": [
+   {
+    "id": "ls24",
+    "name": "Noodle Long and Soft, 24-pack",
+    "price": "$28",
+    "was": "",
+    "url": "https://www.pgatoursuperstore.com/noodle-long-and-soft-double-dozen-2022/1139134001.html"
+   }
+  ]
+ },
+ {
+  "id": "purple-pillow",
+  "title": "Purple Harmony pillow",
+  "options": []
+ },
+ {
+  "id": "quarter-zip",
+  "title": "Fabletics Go-To Oversized Quarter Zip",
+  "options": [
+   {
+    "id": "black",
+    "name": "The Go-To Oversized Quarter Zip, Black",
+    "price": "$21.98 VIP",
+    "was": "$109.95",
+    "url": "https://www.fabletics.com/products/THE-GOTO-OVERSIZED-QUARTER-ZIP-NE2500663-0001"
+   }
+  ]
+ },
+ {
+  "id": "rayban-meta",
+  "title": "Ray-Ban Meta (Gen 2) Wayfarer, Matte Black sunglasses",
+  "options": [
+   {
+    "id": "amz",
+    "name": "Ray-Ban Meta Gen 2 Wayfarer, Matte Black",
+    "price": "$284 on Amazon",
+    "was": "$379",
+    "url": "https://www.amazon.com/dp/B0FLYDJHB4"
+   }
+  ]
+ },
+ {
+  "id": "rent",
+  "title": "One (1) month's rent",
+  "options": []
+ },
+ {
+  "id": "tree-deductible",
+  "title": "Tree-fell-on-my-car deductible",
+  "options": []
+ },
+ {
+  "id": "weekender",
+  "title": "Fabletics Convertible Travel Bag",
+  "options": [
+   {
+    "id": "fab",
+    "name": "The Convertible Travel Bag, Black",
+    "price": "$15 VIP",
+    "was": "$124.95",
+    "url": "https://www.fabletics.com/products/THE-CONVERTIBLE-TRAVEL-BAG-BG2500504-0001"
+   }
+  ]
+ },
+ {
+  "id": "whey",
+  "title": "Whey protein, unflavored",
+  "options": [
+   {
+    "id": "unf",
+    "name": "ON Gold Standard 100% Whey, Unflavored",
+    "price": "$56",
+    "was": "",
+    "url": "https://www.walmart.com/ip/689636835"
+   }
+  ]
+ },
+ {
+  "id": "whoop-band",
+  "title": "WHOOP 5.0 SuperKnit band",
+  "options": [
+   {
+    "id": "slate",
+    "name": "5.0 SuperKnit band, Slate",
+    "price": "$40 on sale",
+    "was": "$49",
+    "url": "https://shop.whoop.com/us/en/products/5-0-superknit-category/?sku=810114366806"
+   }
+  ]
+ }
+]
