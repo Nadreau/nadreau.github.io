@@ -15,7 +15,7 @@ const store = { get: k => { try { return localStorage.getItem(k) } catch (e) { r
 const debounce = (f, ms) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => f(...a), ms) } };
 
 const configured = /^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(SUPABASE_URL || '') && !!SUPABASE_ANON_KEY;
-const sb = configured ? createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { flowType: 'pkce', persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } }) : null;
+const sb = configured ? createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { flowType: 'implicit', persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } }) : null;
 const STORE_PREFIX = (SUPABASE_URL || '') + '/storage/v1/object/public/photos/';
 const PHOTO_RE = /^img\/[A-Za-z0-9._-]+\.(jpe?g|png|webp)$/;
 const src = v => typeof v === 'string' && (PHOTO_RE.test(v) || (configured && v.startsWith(STORE_PREFIX) && /^[A-Za-z0-9._-]+$/.test(v.slice(STORE_PREFIX.length)))) ? v : '';
@@ -169,8 +169,8 @@ function pickFam(it) { const o = it.options, p = o.find(x => x.id === it.pick); 
 function signinPanel() {
   if (S.email && !S.anon && !S.owner) return `<div class="panel signin"><p>You're signed in as <b>${esc(S.email)}</b>, which isn't Niko's email.</p><div class="actions"><button class="btn ghost" data-a="signout">Sign out</button></div></div>`;
   if (!S.signin) return '';
-  if (S.otpSent) return `<form class="panel signin" data-f="otp"><h2>Check your email</h2><p>We sent a sign-in email to <b>${esc(S.otpSent)}</b>. Tap the link in it on this device, or type the code from it here.</p><div class="row2"><label for="otp" class="sr">Code from the email</label><input class="in" id="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="Code"><button class="btn" type="submit">Sign in</button></div><button type="button" class="link" data-a="otp-reset">Use a different email</button></form>`;
-  return `<form class="panel signin" data-f="signin"><h2>Sign in to edit</h2><p>Only Niko's email can edit the list. No password: we email you a link.</p><div class="row2"><label for="si-email" class="sr">Email</label><input class="in" id="si-email" type="email" autocomplete="email" required placeholder="you@example.com"><button class="btn" type="submit">Email me a link</button></div></form>`;
+  if (S.otpSent) return `<div class="panel signin"><h2>Check your email</h2><p>We sent a sign-in link to <b>${esc(S.otpSent)}</b>. Tap it and you're in, on whatever phone or computer you open it on. It can take a minute; check spam too.</p><button type="button" class="link" data-a="otp-reset">Use a different email</button></div>`;
+  return `<form class="panel signin" data-f="signin"><h2>Sign in to edit</h2><p>Only Niko's email can edit the list. No password: we email you a sign-in link.</p><div class="row2"><label for="si-email" class="sr">Email</label><input class="in" id="si-email" type="email" autocomplete="email" required placeholder="you@example.com"><button class="btn" type="submit">Email me a link</button></div></form>`;
 }
 function nikoView() {
   if (S.status !== 'ok') return statusBlock();
