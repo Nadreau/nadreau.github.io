@@ -1,78 +1,66 @@
 {
-  "updated": "2026-12-04T11:42:33Z",
+  "updated": "2026-12-05T11:43:08Z",
   "items": {
-    "apple-watch": {
-      "gps": {
-        "price": "$229 at Best Buy",
-        "was": "$279",
-        "checked": "2026-12-04"
-      },
-      "cell": {
-        "price": "$279 at Best Buy",
-        "was": "$329",
-        "checked": "2026-12-04"
-      }
-    },
     "audible": {
       "m1": {
         "price": "$15",
         "was": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       },
       "m3": {
         "price": "$45",
         "was": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       },
       "m6": {
         "price": "$90",
         "was": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       },
       "m12": {
         "price": "$150",
         "was": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     "iphone-duo": {
       "duo256": {
         "price": "$1,999",
         "was": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       },
       "pro256": {
         "price": "$1,199",
         "was": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     "noodle": {
       "ls24": {
         "price": "$27.99",
         "was": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     "quarter-zip": {
       "black": {
         "price": "$21.98 VIP",
         "was": "$109.95",
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     "rayban-meta": {
       "amz": {
         "price": "$379 at Best Buy",
         "was": "",
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     "weekender": {
       "fab": {
         "price": "$15 VIP",
         "was": "$124.95",
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     }
   }
