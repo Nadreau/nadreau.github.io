@@ -1,59 +1,59 @@
 {
-  "updated": "2026-12-08T11:43:26Z",
+  "updated": "2026-12-09T11:42:13Z",
   "items": {
     "audible": {
       "m1": {
         "price": "$15",
         "was": "",
-        "checked": "2026-12-08"
+        "checked": "2026-12-09"
       },
       "m3": {
         "price": "$45",
         "was": "",
-        "checked": "2026-12-08"
+        "checked": "2026-12-09"
       },
       "m6": {
         "price": "$90",
         "was": "",
-        "checked": "2026-12-08"
+        "checked": "2026-12-09"
       },
       "m12": {
         "price": "$150",
         "was": "",
-        "checked": "2026-12-08"
+        "checked": "2026-12-09"
       }
     },
     "iphone-duo": {
       "duo256": {
         "price": "$1,999",
         "was": "",
-        "checked": "2026-12-08"
+        "checked": "2026-12-09"
       },
       "pro256": {
         "price": "$1,199",
         "was": "",
-        "checked": "2026-12-08"
+        "checked": "2026-12-09"
       }
     },
     "noodle": {
       "ls24": {
         "price": "$27.99",
         "was": "",
-        "checked": "2026-12-08"
+        "checked": "2026-12-09"
       }
     },
     "rayban-meta": {
       "amz": {
-        "price": "$379 at Best Buy",
+        "price": "$379 at Walmart",
         "was": "",
-        "checked": "2026-12-08"
+        "checked": "2026-12-09"
       }
     },
     "weekender": {
       "fab": {
         "price": "$15 VIP",
         "was": "$124.95",
-        "checked": "2026-12-08"
+        "checked": "2026-12-09"
       }
     }
   }
