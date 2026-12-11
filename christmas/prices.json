@@ -1,73 +1,73 @@
 {
-  "updated": "2026-12-10T11:42:26Z",
+  "updated": "2026-12-11T11:43:11Z",
   "items": {
     "apple-watch": {
       "gps": {
         "price": "$229 at Best Buy",
         "was": "$279",
-        "checked": "2026-12-10"
+        "checked": "2026-12-11"
       }
     },
     "audible": {
       "m1": {
         "price": "$15",
         "was": "",
-        "checked": "2026-12-10"
+        "checked": "2026-12-11"
       },
       "m3": {
         "price": "$45",
         "was": "",
-        "checked": "2026-12-10"
+        "checked": "2026-12-11"
       },
       "m6": {
         "price": "$90",
         "was": "",
-        "checked": "2026-12-10"
+        "checked": "2026-12-11"
       },
       "m12": {
         "price": "$150",
         "was": "",
-        "checked": "2026-12-10"
+        "checked": "2026-12-11"
       }
     },
     "iphone-duo": {
       "duo256": {
         "price": "$1,999",
         "was": "",
-        "checked": "2026-12-10"
+        "checked": "2026-12-11"
       },
       "pro256": {
         "price": "$1,199",
         "was": "",
-        "checked": "2026-12-10"
+        "checked": "2026-12-11"
       }
     },
     "noodle": {
       "ls24": {
         "price": "$27.99",
         "was": "",
-        "checked": "2026-12-10"
+        "checked": "2026-12-11"
       }
     },
     "quarter-zip": {
       "black": {
         "price": "$21.98 VIP",
         "was": "$109.95",
-        "checked": "2026-12-10"
+        "checked": "2026-12-11"
       }
     },
     "weekender": {
       "fab": {
         "price": "$15 VIP",
         "was": "$124.95",
-        "checked": "2026-12-10"
+        "checked": "2026-12-11"
       }
     },
     "whoop-band": {
       "slate": {
         "price": "$49",
         "was": "",
-        "checked": "2026-12-10"
+        "checked": "2026-12-11"
       }
     }
   }
