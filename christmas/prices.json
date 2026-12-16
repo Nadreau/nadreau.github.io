@@ -1,37 +1,66 @@
 {
-  "updated": "2026-12-13T11:43:41Z",
+  "updated": "2026-12-16T11:42:31Z",
   "items": {
+    "audible": {
+      "m1": {
+        "price": "$15",
+        "was": "",
+        "checked": "2026-12-16"
+      },
+      "m3": {
+        "price": "$45",
+        "was": "",
+        "checked": "2026-12-16"
+      },
+      "m6": {
+        "price": "$90",
+        "was": "",
+        "checked": "2026-12-16"
+      },
+      "m12": {
+        "price": "$150",
+        "was": "",
+        "checked": "2026-12-16"
+      }
+    },
     "iphone-duo": {
       "duo256": {
         "price": "$1,999",
         "was": "",
-        "checked": "2026-12-13"
+        "checked": "2026-12-16"
       },
       "pro256": {
         "price": "$1,199",
         "was": "",
-        "checked": "2026-12-13"
+        "checked": "2026-12-16"
       }
     },
     "noodle": {
       "ls24": {
         "price": "$27.99",
         "was": "",
-        "checked": "2026-12-13"
+        "checked": "2026-12-16"
+      }
+    },
+    "quarter-zip": {
+      "black": {
+        "price": "$21.98 VIP",
+        "was": "$109.95",
+        "checked": "2026-12-16"
       }
     },
     "weekender": {
       "fab": {
         "price": "$15 VIP",
         "was": "$124.95",
-        "checked": "2026-12-13"
+        "checked": "2026-12-16"
       }
     },
     "whoop-band": {
       "slate": {
         "price": "$49",
         "was": "",
-        "checked": "2026-12-13"
+        "checked": "2026-12-16"
       }
     }
   }
