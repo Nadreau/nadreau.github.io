@@ -1,54 +1,73 @@
 {
-  "updated": "2026-12-17T11:42:41Z",
+  "updated": "2026-12-18T11:41:28Z",
   "items": {
+    "apple-watch": {
+      "gps": {
+        "price": "$209 at Walmart",
+        "was": "$279",
+        "checked": "2026-12-18"
+      }
+    },
     "audible": {
       "m1": {
         "price": "$15",
         "was": "",
-        "checked": "2026-12-17"
+        "checked": "2026-12-18"
       },
       "m3": {
         "price": "$45",
         "was": "",
-        "checked": "2026-12-17"
+        "checked": "2026-12-18"
       },
       "m6": {
         "price": "$90",
         "was": "",
-        "checked": "2026-12-17"
+        "checked": "2026-12-18"
       },
       "m12": {
         "price": "$150",
         "was": "",
-        "checked": "2026-12-17"
+        "checked": "2026-12-18"
+      }
+    },
+    "iphone-duo": {
+      "duo256": {
+        "price": "$1,999",
+        "was": "",
+        "checked": "2026-12-18"
+      },
+      "pro256": {
+        "price": "$1,199",
+        "was": "",
+        "checked": "2026-12-18"
       }
     },
     "noodle": {
       "ls24": {
         "price": "$27.99",
         "was": "",
-        "checked": "2026-12-17"
+        "checked": "2026-12-18"
       }
     },
     "quarter-zip": {
       "black": {
         "price": "$21.98 VIP",
         "was": "$109.95",
-        "checked": "2026-12-17"
+        "checked": "2026-12-18"
       }
     },
-    "rayban-meta": {
-      "amz": {
-        "price": "$284 at Walmart",
-        "was": "$379",
-        "checked": "2026-12-17"
+    "weekender": {
+      "fab": {
+        "price": "$15 VIP",
+        "was": "$124.95",
+        "checked": "2026-12-18"
       }
     },
     "whoop-band": {
       "slate": {
         "price": "$49",
         "was": "",
-        "checked": "2026-12-17"
+        "checked": "2026-12-18"
       }
     }
   }
